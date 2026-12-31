@@ -1,0 +1,12 @@
+websocket:
+  host: 127.0.0.1
+  port: 8765
+
+world:
+  name: world
+
+stage:
+  origin_x: 0
+  origin_y: 64
+  origin_z: 0
+  default_id: stage1_basic

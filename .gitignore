@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Java / Gradle
+plugin/build/
+plugin/.gradle/
+*.class
+
+# Local Minecraft server data
+minecraft/data/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

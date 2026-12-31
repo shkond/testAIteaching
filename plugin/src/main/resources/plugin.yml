@@ -1,0 +1,14 @@
+name: McBlocklyBridge
+version: '1.0.0'
+main: com.teaching.mcblockly.McBlocklyPlugin
+api-version: '1.21'
+description: WebSocket bridge plugin connecting Blockly/FastAPI debugging studio to PaperMC
+commands:
+  mcdebug:
+    description: Manage Blockly debugging stage and agent
+    usage: /mcdebug <reset [stage_id] | status | tp>
+    permission: mcblockly.admin
+permissions:
+  mcblockly.admin:
+    description: Allows controlling the Blockly debugging stage
+    default: op
